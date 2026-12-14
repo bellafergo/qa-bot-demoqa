@@ -7,3 +7,33 @@ evidence/
 # Local DB
 local.db
 *.db
+
+# Secrets and private files (any directory)
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*credentials*.json
+*service-account*.json
+.netrc
+
+# Cookies and browser session state
+*cookie*.txt
+cookies*
+storage_state*.json
+.auth/
+
+# Local database files and dumps
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.dump
+*dump*.sql
+*backup*.sql
+data/
+supabase/.temp/
