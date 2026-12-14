@@ -1,0 +1,60 @@
+# Keep secrets, local data and dev artifacts out of Docker images.
+# Runtime configuration must come from the platform's environment variables.
+
+# Environment files and secrets (any directory)
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/*.crt
+**/id_rsa*
+**/id_ed25519*
+**/*credentials*.json
+**/*service-account*.json
+**/*secret*.json
+**/.netrc
+**/.npmrc
+**/.pypirc
+
+# Cookies and browser/session state
+**/*cookie*
+**/cookies*
+**/storage_state*.json
+**/.auth/
+
+# Local databases
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/*.sqlite
+**/*.sqlite3
+**/*.dump
+**/*dump*.sql
+**/*backup*.sql
+data/
+supabase/.temp/
+
+# Evidence, reports and logs generated at runtime
+evidence/
+**/*.log
+
+# VCS, agent and editor metadata
+.git/
+.gitignore
+.claude/
+.claudeignore
+.cursor/
+.vscode/
+.idea/
+**/.DS_Store
+
+# Python and Node build/dependency artifacts
+.venv/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+**/node_modules/
+vanya-frontend/dist/
